@@ -1,0 +1,10 @@
+[project]
+name = "dqnforcartpole"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.13"
+dependencies = [
+    "gymnasium==1.2.3",
+    "pygame==2.6.1",
+    "torch==2.10.0",
+]
